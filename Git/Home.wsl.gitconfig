@@ -2,7 +2,7 @@
 	path = ~/.config/repository/Git/git-all.common.gitconfig
 	path = ~/.config/repository/Git/git-credentials.gitconfig
 [credential]
-	helper = /mnt/c/Program Files/Git/ucrt64/bin/git-credential-manager.exe
+	helper = /mnt/c/Program\\ Files/Git/ucrt64/bin/git-credential-manager.exe
 	azreposCredentialType = oauth
 [credential "https://github.com"]
 	helper = !/mnt/c/Program\\ Files/GitHub\\ CLI/gh.exe auth git-credential
