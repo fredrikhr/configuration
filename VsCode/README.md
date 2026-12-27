@@ -19,10 +19,12 @@ I have found that the most reliable way to set up VsCode to use the settings and
 ### Windows
 
 ``` cmd
-REM Delete existing VsCode Configuration Folder
-RD /S /Q "%APPDATA%\Code\User"
-MD "%APPDATA%\Code" && MKLINK /J "%APPDATA%\Code\User" "%APPDATA%\Configuration Repository\VsCode"
-MD "%APPDATA%\Code - Insiders" && MKLINK /J "%APPDATA%\Code - Insiders\User" "%APPDATA%\Configuration Repository\VsCode"
+REM Ensure VsCode User Configuration Folder
+MD "%APPDATA%\Code\User"
+ERASE "%APPDATA%\Code\User\settings.json"
+MKLINK "%APPDATA%\Code\User\settings.json" "%APPDATA%\Configuration Repository\VsCode\settings.json"
+ERASE "%APPDATA%\Code\User\keybindings.json"
+MKLINK "%APPDATA%\Code\User\keybindings.json" "%APPDATA%\Configuration Repository\VsCode\keybindings.json"
 ```
 
 The PATH registration for VS Code is a little weird, so I prefer to modify my PATH manually for VS Code. I usually go for the default installation directory, so even when using a user install, I prefer to modify the System-wide PATH if privileged to do so.
