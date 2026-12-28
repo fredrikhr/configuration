@@ -211,7 +211,7 @@
                 "source": "Windows.Terminal.Azure"
             },
             {
-                "commandline": "%ComSpec% /K \"FOR /F \"tokens=*\" %V IN ('\"%ProgramFiles(x86)%\\Microsoft Visual Studio\\Installer\\vswhere.exe\" -latest -property installationPath') DO @CALL \"%~V\\Common7\\Tools\\VsDevCmd.bat\"\"",
+                "commandline": "%ComSpec% /K \"FOR /F \"tokens=*\" %V IN ('\"%ProgramFiles(x86)%\\Microsoft Visual Studio\\Installer\\vswhere.exe\" -latest -property installationPath') DO @CALL \"%~V\\Common7\\Tools\\VsDevCmd.bat\" -arch=amd64 -host_arch=amd64\"",
                 "guid": "{8ca519f9-1ab6-4bb9-aab4-f3660f45ac93}",
                 "hidden": false,
                 "icon": "ms-appx:///ProfileIcons/vs-cmd.png",
